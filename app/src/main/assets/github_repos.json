@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "full_name": "JetBrains/kotlin",
+    "description": "The Kotlin Programming Language",
+    "stargazers_count": 48000,
+    "language": "Kotlin"
+  },
+  {
+    "id": 2,
+    "full_name": "square/okhttp",
+    "description": "Square’s meticulous HTTP client for the JVM, Android, and GraalVM.",
+    "stargazers_count": 44000,
+    "language": "Java"
+  },
+  {
+    "id": 3,
+    "full_name": "google/gson",
+    "description": "A Java serialization/deserialization library to convert Java Objects into JSON and back",
+    "stargazers_count": 22000,
+    "language": "Java"
+  },
+  {
+    "id": 4,
+    "full_name": "ReactiveX/RxJava",
+    "description": "RxJava – Reactive Extensions for the JVM",
+    "stargazers_count": 47000,
+    "language": "Java"
+  },
+  {
+    "id": 5,
+    "full_name": "square/leakcanary",
+    "description": "A memory leak detection library for Android",
+    "stargazers_count": 29000,
+    "language": "Kotlin"
+  },
+  {
+    "id": 6,
+    "full_name": "google/iosched",
+    "description": "The Google I/O Android App",
+    "stargazers_count": 21000,
+    "language": "Kotlin"
+  },
+  {
+    "id": 7,
+    "full_name": "airbnb/lottie-android",
+    "description": "Render After Effects animations natively on Android",
+    "stargazers_count": 34000,
+    "language": "Java"
+  },
+  {
+    "id": 8,
+    "full_name": "facebook/screenshot-tests-for-android",
+    "description": "Generate fast deterministic screenshots during Android instrumentation tests",
+    "stargazers_count": 1700,
+    "language": "Java"
+  },
+  {
+    "id": 9,
+    "full_name": "Kotlin/kotlinx.coroutines",
+    "description": "Library support for Kotlin coroutines",
+    "stargazers_count": 12000,
+    "language": "Kotlin"
+  },
+  {
+    "id": 10,
+    "full_name": "bumptech/glide",
+    "description": "An image loading and caching library for Android focused on smooth scrolling",
+    "stargazers_count": 34000,
+    "language": "Java"
+  },
+  {
+    "id": 11,
+    "full_name": "CymChad/BaseRecyclerViewAdapterHelper",
+    "description": "Powerful and flexible RecyclerView Adapter",
+    "stargazers_count": 24000,
+    "language": "Java"
+  },
+  {
+    "id": 12,
+    "full_name": "JakeWharton/butterknife",
+    "description": "Bind Android views and callbacks to fields and methods",
+    "stargazers_count": 25000,
+    "language": "Java"
+  },
+  {
+    "id": 13,
+    "full_name": "apache/incubator-dubbo",
+    "description": "Apache Dubbo is a high-performance, Java based open source RPC framework.",
+    "stargazers_count": 39000,
+    "language": "Java"
+  },
+  {
+    "id": 14,
+    "full_name": "square/retrofit",
+    "description": "A type-safe HTTP client for Android and Java",
+    "stargazers_count": 42000,
+    "language": "Java"
+  },
+  {
+    "id": 15,
+    "full_name": "greenrobot/EventBus",
+    "description": "Event bus for Android and Java that simplifies communication between Activities",
+    "stargazers_count": 24000,
+    "language": "Java"
+  }
+]
